@@ -105,11 +105,13 @@ The frontend was developed with AI assistance.
 
 ---
 
+
 <p align="center">
   <a href="https://github.com/AliSaghi-11310">
-    <img src="https://img.shields.io/badge/GitHub-AliSaghi--11310-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit My GitHub" />
   </a>
 </p>
+
 
 <p align="center">
   <sub>BUILDING · LEARNING · IMPROVING</sub>
