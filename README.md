@@ -1,94 +1,120 @@
+
 # Ali Saghi
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=50&lines=Backend+Developer;Python+%26+Django+Developer;Building+RESTful+APIs](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&height=50\&lines=Backend+Developer;Python+%26+Django+Developer;Building+RESTful+APIs)" alt="Typing animation" />
-\</p>
-
-\<p align="center">
-&#x20; Backend Development · Problem Solving · Continuous Learning
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=50&lines=Backend+Developer;Python+%7C+Django+%7C+DRF;Building+RESTful+APIs;Learning+%26+Improving" alt="Typing animation" />
+</p>
 
 ---
 
 ## About Me
 
-I'm a self-taught **Backend Developer** focused on building web applications and RESTful APIs using Python and Django.
+I'm a **Backend Developer** focused on building web applications and RESTful APIs using Python, Django, and Django REST Framework.
 
-My main specialization is backend development, including server-side logic, database design, authentication, API development, and application architecture.
+I've spent around a year learning and practicing web development through hands-on projects and independent study.
 
-- Mainly focused on **Python, Django, and Django REST Framework**.
-- Experienced in building RESTful APIs and working with databases.
-- Familiar with JWT authentication, serializers, permissions, and CRUD operations.
-- Basic familiarity with frontend technologies such as HTML, CSS, JavaScript, and React.
-- Improving my backend development skills through practical projects.
-
-Frontend development is not my specialization. I have basic knowledge of frontend tools mainly to understand client-side applications and integrate them with backend APIs.
+- Focused on **Backend Development** with Django and DRF.
+- Experienced in building RESTful APIs and implementing JWT authentication.
+- Working with databases, SQL, and relational data.
+- Familiar with frontend technologies to better understand API integration.
+- Passionate about problem-solving, clean code, and continuous learning.
 
 ## Technologies & Tools
 
-**Backend Development**
+### Backend Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,django,sqlite&theme=dark](https://skillicons.dev/icons?i=python,django,sqlite\&theme=dark)" alt="Backend technologies" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,sqlite,postgres&theme=dark" alt="Backend Technologies" />
+</p>
 
-**Frontend — Basic Familiarity**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" alt="Backend Tools" />
+</p>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)" alt="Frontend technologies" />
-\</p>
+- Django REST Framework
+- RESTful API Development
+- JWT Authentication
+- Serializers & API Permissions
+- CRUD Operations
+- SQL & Database Relationships
 
-**Tools & Platforms**
+### Frontend — Basic Familiarity
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman\&theme=dark)" alt="Development tools" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react&theme=dark" alt="Frontend Technologies" />
+</p>
 
-## Featured Projects
+Basic familiarity with frontend technologies, mainly for understanding frontend development and working with backend APIs.
 
-### \<a href="[https://github.com/AliSaghi-11310/Shortie](https://github.com/AliSaghi-11310/Shortie)">Shortie — URL Shortener\</a>
+## Featured Project
 
-A full-stack URL shortener application built with Django REST Framework and React.
+### [Shortie — URL Shortener](https://github.com/AliSaghi-11310/Shortie)
 
-**Backend implementation:**
+A full-stack URL shortener application with a Django REST Framework backend and a React frontend.
 
-- RESTful API development with Django REST Framework.
-- JWT-based authentication.
-- Automatic short URL generation.
-- Custom aliases and unique code validation.
-- User-specific link management.
-- Click tracking and dashboard statistics.
-- Database models and API integration.
+**Technologies**
 
-The backend was implemented by me. The frontend was developed with AI assistance, while my main focus was backend development and API integration.
+- Backend: Django, Django REST Framework
+- Frontend: React, Vite
+- Database: SQLite
+
+**Features**
+
+- User registration and login
+- JWT Authentication
+- Automatic short URL generation
+- Custom URL aliases
+- Unique alias validation
+- URL redirection
+- Click tracking
+- Personal link management
+- Link deletion
+- Dashboard statistics
+
+**My Contribution**
+
+I independently designed and implemented the backend, including API development, authentication, URL management, and database logic.
+
+The frontend was developed with AI assistance.
 
 ## Currently Learning
 
-| Area                  | Focus                                         |
-| --------------------- | --------------------------------------------- |
-| Python                | Advanced concepts and OOP                     |
-| Django                | Backend development and application structure |
-| Django REST Framework | API design, authentication, permissions       |
-| Databases             | SQL and database relationships                |
-| Backend Engineering   | Clean code, security, and architecture        |
-
-## GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AliSaghi-11310&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=AliSaghi-11310\&show_icons=true\&hide_border=true\&theme=transparent)" alt="GitHub Statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310&layout=compact&hide_border=true&theme=transparent&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=6)" alt="Most Used Languages" />
-\</p>
+| Area | Focus |
+|---|---|
+| Django & PostgreSQL | Database integration, models, relationships and migrations |
+| Django REST Framework | Permissions, filtering and API testing |
+| Backend Development | Improving API design and code quality |
+| React | Strengthening frontend fundamentals |
 
 ---
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/AliSaghi-11310](https://github.com/AliSaghi-11310)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-AliSaghi--11310-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-AliSaghi--11310-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-\</p>
+## GitHub Statistics
 
-\<p align="center">
-&#x20; \<sub>BUILDING · LEARNING · IMPROVING\</sub>
-\</p>
+<p align="center">
+  <img
+    height="165"
+    src="https://github-stats-extended.vercel.app/api?username=AliSaghi-11310&show_icons=true&hide_border=true&theme=transparent"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=AliSaghi-11310&layout=compact&hide_border=true&theme=transparent&langs_count=6"
+    alt="Most Used Languages"
+  />
+</p>
 
-\<p align="center">
-&#x20; \<sub>Designed and maintained by Ali Saghi\</sub>
-\</p>
+---
+
+<p align="center">
+  <a href="https://github.com/AliSaghi-11310">
+    <img src="https://img.shields.io/badge/GitHub-AliSaghi--11310-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>BUILDING · LEARNING · IMPROVING</sub>
+</p>
+
+<p align="center">
+  <sub>Designed and maintained by Ali Saghi</sub>
+</p>
