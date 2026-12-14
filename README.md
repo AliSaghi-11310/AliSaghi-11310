@@ -1,84 +1,93 @@
-# 👋 Hey, I'm Ali!
+# Ali Saghi
 
-### 💻 Backend Developer
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=50&lines=Backend+Developer;Python+%26+Django+Developer;Building+RESTful+APIs](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&height=50\&lines=Backend+Developer;Python+%26+Django+Developer;Building+RESTful+APIs)" alt="Typing animation" />
+\</p>
 
-I'm a developer interested in building web applications and creating efficient backend systems.
-
-I have experience with **HTML, CSS, JavaScript, and React**, and I'm currently focusing on **Python and Django** to improve my backend development skills.
-
-I enjoy learning new technologies, solving problems, and building real-world projects.
-
----
-
-### 🚀 About Me
-
-- 💻 Backend Developer
-- 🐍 Working with Python & Django
-- 🌐 Familiar with HTML, CSS, JavaScript & React
-- 🗄️ Interested in Databases and REST APIs
-- ♟️ Chess enthusiast
-- 🎬 Movie, TV Series & Anime lover
-- 📚 Always learning and improving
+\<p align="center">
+&#x20; Backend Development · Problem Solving · Continuous Learning
+\</p>
 
 ---
 
-### 🛠️ Tech Stack
+## About Me
 
-**Languages & Frameworks**
+I'm a self-taught **Backend Developer** focused on building web applications and RESTful APIs using Python and Django.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,react,cpp" />
-</p>
+My main interest is backend development, including server-side logic, database design, authentication, API development, and application architecture.
 
-**Tools & Technologies**
+- Mainly focused on **Python, Django, and Django REST Framework**.
+- Experienced in building RESTful APIs and working with databases.
+- Familiar with **JWT authentication**, API permissions, serializers, and CRUD operations.
+- Have basic familiarity with frontend technologies such as **HTML, CSS, JavaScript, and React**.
+- Currently improving my backend development skills through practical projects.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postgresql,sqlite" />
-</p>
+My primary specialization is backend development. Frontend technologies are currently secondary skills that I use to understand and integrate with client-side applications.
+
+## Technologies & Tools
+
+**Backend Development**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,django,sqlite&theme=dark](https://skillicons.dev/icons?i=python,django,sqlite\&theme=dark)" alt="Backend technologies" />
+\</p>
+
+**Frontend Familiarity**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)" alt="Frontend technologies" />
+\</p>
+
+**Tools & Platforms**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman\&theme=dark)" alt="Development tools" />
+\</p>
+
+## Featured Projects
+
+### [Shortie — URL Shortener](https://github.com/AliSaghi-11310/Shortie)
+
+A full-stack URL shortener application built with Django REST Framework and React.
+
+**Backend implementation:**
+
+- RESTful API development with Django REST Framework.
+- JWT-based authentication.
+- URL shortening and automatic short-code generation.
+- Custom aliases and unique code validation.
+- User-specific link management.
+- Click tracking and dashboard statistics.
+- Database models and API integration.
+
+The frontend was developed with AI assistance, while my main focus was implementing and integrating the backend.
+
+## Currently Learning
+
+| Area                  | Focus                                          |
+| --------------------- | ---------------------------------------------- |
+| Python                | Advanced concepts and OOP                      |
+| Django                | Backend development and application structure  |
+| Django REST Framework | API design, authentication, permissions        |
+| Databases             | SQL, database relationships and optimization   |
+| Backend Engineering   | Clean code, security and scalable architecture |
+
+## GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AliSaghi-11310&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=AliSaghi-11310\&show_icons=true\&hide_border=true\&theme=transparent)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310&layout=compact&hide_border=true&theme=transparent&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=6)" alt="Most Used Languages" /> \</p>
 
 ---
 
+\<p align="center">
+&#x20; \<a href="[https://github.com/AliSaghi-11310](https://github.com/AliSaghi-11310)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-AliSaghi--11310-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-AliSaghi--11310-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
+\<p align="center">
+&#x20; \<sub>BUILDING · LEARNING · IMPROVING\</sub>
+\</p>
 
-
-### 📈 My GitHub Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AliSaghi-11310&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Graph"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/AliSaghi-11310?style=flat-square&color=8957e5&label=Followers" />
-  <img src="https://komarev.com/ghpvc/?username=AliSaghi-11310&style=flat-square&color=238636&label=Profile%20Views" />
-</p>
-
-
-
-### 🎯 Current Goals
-
-- Deepen my knowledge of Python and Django
-- Build powerful backend applications
-- Improve my API development skills
-- Learn more about databases and software architecture
-- Build useful and real-world projects
-
----
-
-### 📫 Connect With Me
-
-<p>
-  <a href="https://hilarious-cactus-4f16fe.netlify.app">
-    <img src="https://img.shields.io/badge/Personal%20Website-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <i>"Code. Learn. Build. Repeat."</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+\<p align="center">
+&#x20; \<sub>Designed and maintained by Ali Saghi\</sub>
+\</p>
