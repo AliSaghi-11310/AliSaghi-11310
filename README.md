@@ -1,12 +1,8 @@
 # Ali Saghi
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=50&lines=Backend+Developer;Python+%26+Django+Developer;Building+RESTful+APIs](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&height=50\&lines=Backend+Developer;Python+%26+Django+Developer;Building+RESTful+APIs)" alt="Typing animation" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=50&lines=Backend+Developer;Python+%26+Django+Developer;Building+RESTful+APIs](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&height=50\&lines=Backend+Developer;Python+%26+Django+Developer;Building+RESTful+APIs)" alt="Typing animation" /> \</p>
 
-\<p align="center">
-&#x20; Backend Development · Problem Solving · Continuous Learning
-\</p>
+\<p align="center">   Backend Development · Problem Solving · Continuous Learning \</p>
 
 ---
 
@@ -22,15 +18,13 @@ My main interest is backend development, including server-side logic, database d
 - Have basic familiarity with frontend technologies such as **HTML, CSS, JavaScript, and React**.
 - Currently improving my backend development skills through practical projects.
 
-My primary specialization is backend development. Frontend technologies are currently secondary skills that I use to understand and integrate with client-side applications.
+My primary specialization is backend development. Frontend technologies are secondary skills that I use to understand and integrate with client-side applications.
 
 ## Technologies & Tools
 
 **Backend Development**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,django,sqlite&theme=dark](https://skillicons.dev/icons?i=python,django,sqlite\&theme=dark)" alt="Backend technologies" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,django,sqlite&theme=dark](https://skillicons.dev/icons?i=python,django,sqlite\&theme=dark)" alt="Backend technologies" /> \</p>
 
 **Frontend Familiarity**
 
@@ -74,7 +68,10 @@ The frontend was developed with AI assistance, while my main focus was implement
 
 ## GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AliSaghi-11310&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=AliSaghi-11310\&show_icons=true\&hide_border=true\&theme=transparent)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310&layout=compact&hide_border=true&theme=transparent&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=6)" alt="Most Used Languages" /> \</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AliSaghi-11310&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=AliSaghi-11310\&show_icons=true\&hide_border=true\&theme=transparent)" alt="GitHub Statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310&layout=compact&hide_border=true&theme=transparent&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=AliSaghi-11310\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=6)" alt="Most Used Languages" />
+\</p>
 
 ---
 
